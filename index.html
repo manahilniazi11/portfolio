@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #1f1c2c;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #928dab;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    #about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 12px 25px;
+      border-radius: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      font-weight: bold;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      background: #928dab;
+      color: #fff;
+    }
+
+    #projects .card {
+      background: #fff;
+      padding: 20px;
+      margin: 15px;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+    #contact p {
+      text-align: center;
+      font-size: 1.1rem;
+      margin: 8px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1f1c2c;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hi, I'm Manahil Khan</h1>
+  <p>Web Developer | UI/UX Designer</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate web developer with experience in building modern and responsive
+    websites. I love creating user-friendly applications and exploring new technologies.
+    I am a passionate and dedicated web developer with a strong interest in creating modern, responsive, and user-friendly websites. I have hands-on experience in both frontend and backend technologies, allowing me to build complete web solutions. I enjoy designing clean UI/UX using tools like Figma and turning ideas into functional applications. 
+
+I am continuously learning new technologies such as ASP.NET and C# to enhance my development skills. Along with development, I also have experience in video editing and working with Microsoft Office tools. I am a quick learner, detail-oriented, and always eager to improve my skills. My goal is to create impactful digital experiences and grow as a professional developer.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">PHP</div>
+    <div class="skill">SQL</div>
+    <div class="skill">SQL Server</div>
+    <div class="skill">ASP.NET</div>
+    <div class="skill">C#</div>
+    <div class="skill">UI/UX Design (Figma)</div>
+    <div class="skill">Microsoft Office (Word, Excel, PowerPoint, etc)</div>
+    <div class="skill">Video Editing (CapCut, InShot)</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>BAZAARDOST</h3>
+    <p>E-commerce website using PHP and SQL with cart and user functionality.</p>
+  </div>
+
+  <div class="card">
+    <h3>E-Project Websites</h3>
+    <p>3-4 dynamic websites built using PHP, ASP.NET, and frontend technologies (HTML, CSS, JavaScript).</p>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: manahil28khan@gmail.com</p>
+  <p>LinkedIn: linkedin.com/in/your-profile</p>
+  <p>GitHub: github.com/your-profile</p>
+</section>
+
+<footer>
+  <p>© 2025 Manahil Khan. All Rights Reserved.</p>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll("section");
+  window.addEventListener("scroll", () => {
+    const triggerBottom = window.innerHeight * 0.8;
+    sections.forEach((sec) => {
+      const boxTop = sec.getBoundingClientRect().top;
+      if (boxTop < triggerBottom) {
+        sec.classList.add("show");
+      } else {
+        sec.classList.remove("show");
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
